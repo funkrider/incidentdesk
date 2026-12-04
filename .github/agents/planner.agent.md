@@ -14,12 +14,6 @@ One sentence: what is different when the work is done.
 ## Steps
 Numbered steps. Each step names the file it changes.
 
-## Goal
-One sentence: what is different when the work is done.
-
-## Steps
-Numbered steps. Each step names the file it changes.
-
 ## Tests
 For each success criterion of the issue, the test that proves it.
 
