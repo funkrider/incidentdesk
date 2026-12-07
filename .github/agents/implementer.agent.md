@@ -1,7 +1,6 @@
 ---
 name: implementer
 description: Implements one issue by following its approved plan in docs/plans/. It changes code and tests on its own branch.
-Configure Tools...
 tools: ["read", "search", "edit", "execute"]
 ---
 
