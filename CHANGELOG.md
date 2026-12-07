@@ -4,6 +4,7 @@ What changed for the people who use IncidentDesk: on-call engineers, support and
 
 ## Unreleased
 
+- Customer-facing incidents now get the same priority boost at night and on weekends as during the day.
 - Added finished files for the practice lessons under `artifacts/`.
 
 ## 1.4.0
